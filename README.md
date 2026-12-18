@@ -1,4 +1,4 @@
-# Screen Rotation Manager Privacy Policy
+# Screen Rotation Control & Lock Privacy Policy
 
 Published via GitHub Pages at `https://krixoko.github.io/screenrotationmanager-privacy/`.
 - English entry: `index.html`
